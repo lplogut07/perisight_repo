@@ -1,0 +1,17 @@
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos generados por Streamlit (LaTeX cache)
+media/Tex/
+media/texts/
+
+# Archivos de sistema de Windows
+desktop.ini
+Thumbs.db
+
+# Entornos virtuales
+.venv/
+venv/
+env/

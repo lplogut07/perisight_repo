@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/3289128961_4125928359_223132457.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_2625337023_1267365973.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_4189728552_4088322389.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_2579484148_2222322332.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_3201849554_300385233.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_1589529878_4213740511.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_370289789_1193309469.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_321252876_842437804.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_3201849554_3352900274.mp4'
+file 'file:C:/Users/luisp/OneDrive/Escritorio/proyectoGCD/perisight/media/videos/escena_13/1080p60/partial_movie_files/Escena13LogoFinal/1252442700_1218579536_624632782.mp4'
